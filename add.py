@@ -4,3 +4,7 @@ c=a+b
 print(c)
 d=a-b
 print(d)
+x=a*b
+print(x)
+y=a\b
+print(y)
